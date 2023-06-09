@@ -1,17 +1,15 @@
-**Proyecto RPA:** AFIL - Afiliación y desafiliación del débito automático
+**Proyecto RPA:** PTYAP - Protección de Tarjetas
 
 **Equipo**
 
-
-
 | **Nombre** | **Rol** | **Correo** |
 |-|-|-|
-|  | Arquitecto RPA | [aaaa.bbbb@mdp.com.pe](mailto:aaaa.bbbb@mdp.com.pe) |
-|  | Desarrollador RPA | [xxxx.yyyy@mdp.com.pe](mailto:xxxx.yyyy@mdp.com.pe) |
+| Luis Enrique Felix Flores | Arquitecto RPA | [architect.bbbb@mdp.com.pe](mailto:aaaa.bbbb@mdp.com.pe) |
+| Cristian Alex Limas Villanueva | Desarrollador RPA | [developer.yyyy@mdp.com.pe](mailto:xxxx.yyyy@mdp.com.pe) |
+
+
 
 **Diagramas de Arquitectura**
-
-
 
 | **Nombre** | **Descripción** | **Archivo** |
 | --- | --- | --- |
