@@ -1,4 +1,4 @@
-**Proyecto RPA:** PTYAP - Protección de Tarjetas
+**Proyecto RPA:** PTYAP - Protección de Tarjetas YAPE
 
 **Equipo**
 
