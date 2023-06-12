@@ -1,43 +1,14 @@
-**Proyecto RPA:** PTYAP - Protección de Tarjetas YAPE
 
-**Estados:** 
-**EN REVISIÓN**
-**TERMINADO**
+:computer: **Proyecto RPA:** PTYAP - Protección de Tarjetas YAPE
+---
 
-$\textcolor{Green}{\textsf{Should be magenta}}$ 
-$\textcolor{Orange}{\textsf{Color didint work .}}$ 
+:notebook:
+**Estados:** **$\textcolor{#FF5E33}{\textsf{En Revisión}}$** / $\textcolor{Green}{\textsf{Terminado}}$
 
-
-
-**Estados:**
-```diff
-+ TERMINADO
-```
-
-```diff
-! EN REVISIÓN
-```
-
-```diff
-- text in red
-+ text in green
-! text in orange
-# text in gray
-@@ text in purple (and bold)@@
-```
-
-<span style="color: red;">text</span>
-
-Roses are \textcolor{red}{red}
-
-
-<span style="color:red">
-Text content
-</span>
-
-
+---
 
 **Equipo**
+---
 
 | **Nombre** | **Rol** | **Correo** |
 |-|-|-|
@@ -45,8 +16,8 @@ Text content
 | Cristian Alex Limas Villanueva | Desarrollador RPA | [developer.yyyy@mdp.com.pe](mailto:xxxx.yyyy@mdp.com.pe) |
 
 
-
 **Diagramas de Arquitectura**
+---
 
 | **Nombre** | **Descripción** | **Archivo** |
 | --- | --- | --- |
@@ -69,8 +40,8 @@ Para poder editar el diagrama se debe utilizar la herramienta online [draw.io](h
 
 | **Versión** | **Fecha dd/MM/yyyy** | **Editor/Autor** | **Naturaleza del cambio** | **Estado** | **Revisado Por** |
 |-|-|-|-|-|-|
-| 1.0  |  27/10/2022 |   | Creación de:* Arquitectura Física * Arquitectura Lógica * Diagrama de contexto | TERMINADOGreen |    |
-| 1.0 | 03/11/2022 |   | Creación de Diagrama de Secuencia | TERMINADOGreen |    |
+| 1.0  |  27/10/2022 |   | Creación de:* Arquitectura Física * Arquitectura Lógica * Diagrama de contexto | $\textcolor{Green}{\textsf{TERMINADO}}$ |    |
+| 1.0 | 03/11/2022 |   | Creación de Diagrama de Secuencia | $\textcolor{Green}{\textsf{Terminado}}$ |    |
 | 1.1 | 28/12/2022 |  | Actualización de usuario Acsel-X por el uso del IAM | TERMINADOGreen |  |
 
 
