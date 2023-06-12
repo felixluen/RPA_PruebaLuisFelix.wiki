@@ -1,5 +1,42 @@
 **Proyecto RPA:** PTYAP - Protección de Tarjetas YAPE
 
+**Estados:** 
+**EN REVISIÓN**
+**TERMINADO**
+
+$\textcolor{Green}{\textsf{Should be magenta}}$ 
+$\textcolor{Orange}{\textsf{Color didint work .}}$ 
+
+
+
+**Estados:**
+```diff
++ TERMINADO
+```
+
+```diff
+! EN REVISIÓN
+```
+
+```diff
+- text in red
++ text in green
+! text in orange
+# text in gray
+@@ text in purple (and bold)@@
+```
+
+<span style="color: red;">text</span>
+
+Roses are \textcolor{red}{red}
+
+
+<span style="color:red">
+Text content
+</span>
+
+
+
 **Equipo**
 
 | **Nombre** | **Rol** | **Correo** |
