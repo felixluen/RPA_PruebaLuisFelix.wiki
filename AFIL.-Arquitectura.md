@@ -1,5 +1,5 @@
 :robot: 
-**Proyecto RPA:** PTYAP - Protección de Tarjetas YAPE
+**Proyecto RPA:** AFIL - Afiliación y desafiliación del débito automático
 ---
 
 :notebook: 
@@ -13,7 +13,7 @@
 | **Nombre** | **Rol** | **Correo** |
 |-|-|-|
 | Luis Enrique Felix Flores | Arquitecto RPA | [architect.bbbb@mdp.com.pe](mailto:aaaa.bbbb@mdp.com.pe) |
-| Cristian Alex Limas Villanueva | Desarrollador RPA | [developer.yyyy@mdp.com.pe](mailto:xxxx.yyyy@mdp.com.pe) |
+| Erasmo Boluarte | Desarrollador RPA | [developer.yyyy@mdp.com.pe](mailto:xxxx.yyyy@mdp.com.pe) |
 
 
 :paperclip: **Diagramas de Arquitectura**
